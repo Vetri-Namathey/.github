@@ -29,6 +29,7 @@
 <img src="./assets/name-2.svg" width="165" alt="K S Venkatram" /><br/><br/>
 <a href="https://github.com/venkatramks"><img src="./assets/l-github.svg" width="30" alt="K S Venkatram on GitHub" title="K S Venkatram on GitHub" /></a>
 <a href="https://www.linkedin.com/in/venkatram-krishnapuram"><img src="./assets/l-linkedin.svg" width="30" alt="K S Venkatram on LinkedIn" title="K S Venkatram on LinkedIn" /></a>
+<a href="https://portfoliovenkat-eta.vercel.app"><img src="./assets/l-portfolio.svg" width="30" alt="K S Venkatram portfolio" title="K S Venkatram portfolio" /></a>
 <a href="mailto:venkatram.ks@gmail.com"><img src="./assets/l-mail.svg" width="30" alt="Email K S Venkatram" title="Email K S Venkatram" /></a>
 </td>
 <td align="center" width="180" valign="top">
